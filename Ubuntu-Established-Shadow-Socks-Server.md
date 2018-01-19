@@ -1,7 +1,7 @@
 1.Update softwares: **apt-get update**  
 2.Install python: **apt-get install python-pip**  
 3.Install shadow socks server: pip install shadowsocks  
-4.Edit config file:  
+4.Edit config file named 'shadowsocks.json' & save it in the folder '/etc/':  
 ======== below is the file content =========  
 {  
     "server":"my_server_ip",  
