@@ -6,3 +6,8 @@
 * 安装：sudo dpkg -i xxxx.deb
 * 卸载：sudo dpkg -r xxxx
 * 查找：sudo dpkg -l *chrome*
+
+3.添加用户且分配group
+* 添加用户：adduser example_user
+* 添加用户到sudo group：adduser example_user sudo
+
