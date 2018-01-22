@@ -5,7 +5,7 @@
 
 2. 将密钥对上传到远程服务器
   * 用命令[mkdir -p ~/.ssh && sudo chmod -R 700 ~/.ssh/]在远程服务器创建".ssh"目录并修改权限
-  * 用命令[scp ~/.ssh/id_rsa.pub your_user@your_server_ip:~/.ssh/authorized_keys]将本地Mac的公钥上传到远程服务器
+  * 用命令[scp \~/.ssh/id_rsa.pub your_user@your_server_ip:\~/.ssh/authorized_keys]将本地Mac的公钥上传到远程服务器
 
 3. 修改远程服务器配置
 使用vi打开文件"/etc/ssh/sshd_config"
