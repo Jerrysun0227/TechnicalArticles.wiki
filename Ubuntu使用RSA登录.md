@@ -8,7 +8,7 @@
   * 用命令[scp ~/.ssh/id_rsa.pub your_user@your_server_ip:~/.ssh/authorized_keys]将本地Mac的公钥上传到远程服务器
 
 3. 修改远程服务器配置
-使用vi打开文件"/etc/ssh/sshd_config"  
+使用vi打开文件"/etc/ssh/sshd_config"
 * 禁用root账户登录：找到"PermitRootLogin"将其后面的值改为："no"  
 * 禁用SSH密码登录：找到"PasswordAuthentication"将其后面的值改为："no"  
 
