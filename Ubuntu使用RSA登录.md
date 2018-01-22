@@ -8,10 +8,10 @@
 * 用命令[scp ~/.ssh/id_rsa.pub your_user@your_server_ip:~/.ssh/authorized_keys]将本地Mac的公钥上传到远程服务器
 
 3.修改远程服务器配置
-使用vi打开文件"/etc/ssh/sshd_config"
-1)禁用root账户登录：找到"PermitRootLogin"将其后面的值改为："no"
-2)禁用SSH密码登录：找到"PasswordAuthentication"将其后面的值改为："no"
+使用vi打开文件"/etc/ssh/sshd_config"  
+1)禁用root账户登录：找到"PermitRootLogin"将其后面的值改为："no"  
+2)禁用SSH密码登录：找到"PasswordAuthentication"将其后面的值改为："no"  
 
-4.重启远程服务器的SSH服务，使配置生效
-* Ubuntu 15.10+：sudo systemctl restart sshd
-* Ubuntu 14.04：sudo service ssh restart
+4.重启远程服务器的SSH服务，使配置生效  
+* Ubuntu 15.10+：sudo systemctl restart sshd  
+* Ubuntu 14.04：sudo service ssh restart  
