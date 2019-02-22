@@ -49,10 +49,12 @@ scheme的值可以是http，https二选其一，也可以全部都加上。host�
 
 ### 2.生成assetlinks.json文件
 Android Studio 2.3及以上版本提供了可视化的工具"APP Links Assistant"用来生成assetlinks.json文件，如下图所示:
-
+![APP Links Assistant](https://github.com/Jerrysun0227/TechnicalArticles/blob/master/images/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202019-02-22%2010.13.40.png?raw=true)
 点击第三步中的"Open Digital Asset Links File Generator"按钮，会在编辑区域打开如下编辑页面：
-
-在Site domain下面的文本框中输入域名，在Application ID文本框中输入APP的packagename，SHA256 Fingerprint选择相应版本的签名文件即可，然后点击"Generate Digital Asset Links File"按钮，会在下方的Preview中显示生成的文件的内容，然后点击"Save file"按钮将文件保存，并上传至域名/.well-known文件夹下，需要确保上传至网站的文件的content-type为application/json，否则不能通过验证
+![Open Digital Asset Links File Generator](https://github.com/Jerrysun0227/TechnicalArticles/blob/master/images/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202019-02-22%2010.59.29.png?raw=true)
+在Site domain下面的文本框中输入域名，在Application ID文本框中输入APP的packagename，SHA256 Fingerprint选择相应版本的签名文件即可，然后点击"Generate Digital Asset Links File"按钮，会在下方的Preview中显示生成的文件的内容，如下图所示：
+![Generate Digital Asset Links File](https://github.com/Jerrysun0227/TechnicalArticles/blob/master/images/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202019-02-22%2010.59.43.png?raw=true)
+然后点击"Save file"按钮将文件保存，并上传至域名/.well-known文件夹下，需要确保上传至网站的文件的content-type为application/json，否则不能通过验证
 最后点击"Link and Verify"按钮，验证文件是否正确，验证通过后，会在strings.xml文件中增加如下代码：
 ```xml
 <resources>
